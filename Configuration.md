@@ -1,1 +1,2 @@
-Welcome to the Akarin wiki!
+Welcome to the Akarin `configuration` page!
+
