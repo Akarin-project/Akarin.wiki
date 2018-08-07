@@ -9,13 +9,13 @@ Work in progress
 ### Alternative
 | section | default | description | 
 | :- | :-: | :- | 
-| legacy-versioning-compat | `false` | We have modified the versioning system so we can check version from our repo and so on, however, this breaks a method that may be access by plugins using reflection. <br> This option provides you to enable the compatibility, but this will may cause the slight memory leak. <br> Enable this is not recommended since the assumed plugin is rare and we can automatically detect that behaviour and enable it if needed. | 
-| legacy-world-timings-required | `false` | World ticking is finished by multiple threads, this will breaks most timings during world ticking (only entities, currently). <br> Although we will filter those access and ignore them, this may cause those timings not accurate, you can enable this if you still want to see them. | 
-| allow-spawner-modify | `true` | Mojang added the feature that players can modify the type of spawner by using an monster egg. <br> A monster egg is easy to get even in vanilla, this will cause serious gameplay-break issue in survival servers, you can disable it today without plugins. |
+| legacy-versioning-compat | `false` | We have modified the versioning system so we can check version from our repo and so on, however, this breaks a method that may be accessed by plugins using reflection. <br> This option provides you to enable the compatibility, but this will may cause a slight memory leak. <br> Enable this is not recommended since the assumed plugin is rare and we can automatically detect that behaviour and enable it if needed. | 
+| legacy-world-timings-required | `false` | World ticking is finished by multiple threads, this will break most timings during world ticking (only entities, currently). <br> Although we will filter those access and ignore them, this may cause those timings not accurate, you can enable this if you still want to see them. | 
+| allow-spawner-modify | `true` | Mojang added the feature that players can modify the type of spawner by using a monster egg. <br> A monster egg is easy to get even in vanilla, this will cause the serious gameplay-break issue in survival servers, you can disable it today without plugins. |
 | disable-end-portal-create | `false` | To disable end portal but not 'disable' the world is not an easy thing via plugins. |
 | version-update-interval | 3600s | `Paper` will cache the version query result, you can change the caching time here. |
 | force-difficulty-on-hardcore | `true` | When the hardcore mode is on, vanilla will lock the difficulty to `HARD`, you can disable the limit now. |
-| gc-before-stuck-restart | `true` | Someone uses Raspberry Pi to run their server, unfortunately, the low memory always make even stopping server impossible and stuck there for hours, we will collect the garbage before the restart which you can configurage in `spigot.yml`. |
+| gc-before-stuck-restart | `true` | Someone uses Raspberry Pi to run their server, unfortunately, the low memory always make even stopping server impossible and stuck there for hours, we will collect the garbage before the restart which you can configure in `spigot.yml`. |
 | modified-server-brand-name | N/A | Some plugins will detect the name of server software aggressively, you can mock them now. |
 
 ### ~~Messages~~
