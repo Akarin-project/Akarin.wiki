@@ -1,5 +1,10 @@
 > Welcome to the Akarin `configuration` page!
 
+
+| section | default | description | 
+| :- | :-: | :- | 
+| config-version | `1` | Do not modify this, Akarin will detect this value when we changed configuration format and will automatically transfer your configuration value to the new format. |
+
 ### Bootstrap
 | section | default | description | 
 | :- | :-: | :- | 
