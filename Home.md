@@ -1,7 +1,9 @@
 > Welcome to the Akarin `configuration` page!
 
 ### Bootstrap
-Work in progress
+| section | default | description | 
+| :- | :-: | :- | 
+| extra-local-address | N/A | Multiple bind support, you can bind your server to more than one address. <br> It's similar with `server-ip` in `server.properties`, `0.0.0.0` accepts connection from any IP address. <br> For example, add `0.0.0.0:<port>` if you simply want to broadcast your server to one more port. |
 
 ### Core
 Work in progress
