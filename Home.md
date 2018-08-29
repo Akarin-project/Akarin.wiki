@@ -1,6 +1,5 @@
 > Welcome to the Akarin `configuration` page!
 
-
 | section | default | description | 
 | :- | :-: | :- | 
 | config-version | `1` | Do not modify this, Akarin will detect this value when we changed configuration format and will automatically transfer your configuration value to the new format. |
@@ -11,6 +10,11 @@
 | extra-local-address | N/A | Multiple bind support, you can bind your server to more than one address. <br> It's similar with `server-ip` in `server.properties`, `0.0.0.0` accepts connection from any IP address. <br> For example, add `0.0.0.0:<port>` if you simply want to broadcast your server to one more port. |
 
 ### Core
+| section | default | description | 
+| :- | :-: | :- | 
+| keep-alive-response-timeout | 30s | The max allowed response time for the client, if the client didn't response the keep-alive packet until this setting, the server will kick the player as the timeout. <br> Paper allow modifying this by the system property, we moved this to the configuration for more accessible. |
+| chunk-save-threads | `2` | There is only one saver thread in vanilla, reasonably increase the thread amount can speed up the chunk saving, but only visible when server stopping since they are in the different threads. <br> Increase this unproperly can be harmful. |
+
 Work in progress
 
 ### Alternative
